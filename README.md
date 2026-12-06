@@ -1,24 +1,20 @@
-# TÍTULO DO PROJETO
+# Jogo da Velha
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Engenharia de Aplicações Móveis`
 
-`20XX - Semestre XX`
+`2026 - Semestre 2`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Diana Vitoria (dsanabarb - dsanabarb@gmail.com)
 
 ## Professor
 
-- Mestre Yoda
+- Will Machado
 
-<BR/>
-<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
+<img width="1825" height="2048" alt="7AA7C078-1993-4DC6-90C7-C44C92CF4184" src="https://github.com/user-attachments/assets/0953a1a2-74f7-43c4-9ac6-74d5b6373cd7" />
 
 
 # Documentação
