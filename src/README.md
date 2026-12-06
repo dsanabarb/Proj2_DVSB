@@ -13,16 +13,14 @@ import {
   Platform,
 } from 'react-native';
 
-// ---------------------------------------------------------------------------
-// 1) COLE AQUI A CONFIG DO SEU PROJETO FIREBASE (a mesma do console)
-// ---------------------------------------------------------------------------
 const firebaseConfig = {
-  apiKey: 'SUA_API_KEY',
-  authDomain: 'SEU_PROJETO.firebaseapp.com',
-  projectId: 'SEU_PROJETO',
-  storageBucket: 'SEU_PROJETO.firebasestorage.app',
-  messagingSenderId: '000000000000',
-  appId: '1:000000000000:web:xxxxxxxxxxxxxxxx',
+  apiKey: "AIzaSyBPQeAIHo044aAGFYovU1pINH5lVz_JGOw",
+  authDomain: "projeto-2-jogo-da-velha-dvsb.firebaseapp.com",
+  projectId: "projeto-2-jogo-da-velha-dvsb",
+  storageBucket: "projeto-2-jogo-da-velha-dvsb.firebasestorage.app",
+  messagingSenderId: "575699575415",
+  appId: "1:575699575415:web:9e793ec8a67b2e67975c72",
+  measurementId: "G-RB3Z0DR1LD"
 };
 
 // ---------------------------------------------------------------------------
